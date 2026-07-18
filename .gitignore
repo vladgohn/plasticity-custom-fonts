@@ -1,0 +1,13 @@
+node_modules/
+converted/
+*.typeface-json
+
+# Do not accidentally publish font files. Many fonts are not redistributable.
+*.ttf
+*.otf
+*.ttc
+*.otc
+*.woff
+*.woff2
+
+!.gitkeep
